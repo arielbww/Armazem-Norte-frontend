@@ -42,7 +42,7 @@ Pelo painel: **Workers & Pages → Create application → Pages → Connect to G
 - Branch: `main`.
 - Build command: `npm run build`.
 - Output directory: `dist`.
-- Environment variable, Production e Preview:
+- Variável de build: já vem commitada em `.env.production`, não precisa cadastrar no painel.
   ```text
   VITE_API_URL=https://armazem-norte-backend.arielnunes124.workers.dev
   ```
