@@ -1,6 +1,12 @@
 import type { Client, ClientInput, Credentials, FieldIssue, Favorite, Product } from "./types";
 
-const BASE_URL = (import.meta.env.VITE_API_URL ?? "http://localhost:8787").replace(/\/$/, "");
+const PRODUCTION_API_URL = "https://armazem-norte-backend.arielnunes124.workers.dev";
+const LOCAL_API_URL = "http://localhost:8787";
+
+const BASE_URL = (import.meta.env.PROD ? PRODUCTION_API_URL : import.meta.env.VITE_API_URL ?? LOCAL_API_URL).replace(
+  /\/$/,
+  "",
+);
 
 export class ApiError extends Error {
   constructor(

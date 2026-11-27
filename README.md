@@ -42,10 +42,7 @@ Pelo painel: **Workers & Pages → Create application → Pages → Connect to G
 - Branch: `main`.
 - Build command: `npm run build`.
 - Output directory: `dist`.
-- Variável de build: já vem commitada em `.env.production`, não precisa cadastrar no painel.
-  ```text
-  VITE_API_URL=https://armazem-norte-backend.arielnunes124.workers.dev
-  ```
+- Variável de build: não precisa cadastrar no painel. Build de produção usa a URL fixa em `src/api.ts`; `VITE_API_URL` só vale no dev local.
 
 Use nome de projeto `armazem-norte` para casar com o CORS já configurado na API (`PAGES_PROJECT=armazem-norte`). Se a Cloudflare der outro domínio, atualize `ALLOWED_ORIGINS` no Worker e redeploy.
 
